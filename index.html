@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Cumpleaños Andrea ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(-45deg,#ff4d8d,#ff85a2,#c471ed,#8e54e9);
+    background-size:400% 400%;
+    animation:fondo 12s ease infinite;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.carta{
+    width:90%;
+    max-width:850px;
+    padding:50px;
+    border-radius:30px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.18);
+    border:1px solid rgba(255,255,255,.3);
+    box-shadow:0 8px 40px rgba(0,0,0,.25);
+    text-align:center;
+    z-index:5;
+    animation:aparecer 2s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.titulo{
+    color:white;
+    font-size:3rem;
+    margin-bottom:30px;
+    text-shadow:0 0 20px #fff;
+}
+
+.frase{
+    background:rgba(255,255,255,.25);
+    padding:25px;
+    border-radius:20px;
+    color:white;
+    font-size:1.6rem;
+    font-style:italic;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.tequiero{
+    font-size:2.3rem;
+    color:white;
+    font-weight:bold;
+    text-shadow:0 0 20px #ffb6d9;
+}
+
+.rosa{
+    position:absolute;
+    font-size:70px;
+    animation:flotar 5s ease-in-out infinite;
+}
+
+.r1{
+    top:20px;
+    left:20px;
+}
+
+.r2{
+    bottom:20px;
+    right:20px;
+}
+
+@keyframes flotar{
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+.corazon{
+    position:absolute;
+    color:white;
+    animation:subir linear infinite;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="rosa r1">🌹</div>
+<div class="rosa r2">🌹</div>
+
+<div class="carta">
+
+    <h1 class="titulo">
+        🎂 Feliz Cumpleaños Andrea 🎂
+    </h1>
+
+    <div class="frase">
+        “I love your eyes, but I love mine more because without mine I couldn't see yours.”
+    </div>
+
+    <div class="tequiero">
+        ❤️ Te quiero mucho ❤️
+    </div>
+
+</div>
+
+<script>
+
+for(let i=0;i<60;i++){
+
+    let c=document.createElement("div");
+
+    c.className="corazon";
+    c.innerHTML="❤";
+
+    c.style.left=Math.random()*100+"vw";
+    c.style.fontSize=(15+Math.random()*30)+"px";
+    c.style.animationDuration=(5+Math.random()*10)+"s";
+    c.style.animationDelay=Math.random()*5+"s";
+
+    document.body.appendChild(c);
+}
+
+</script>
+
+</body>
+</html>
